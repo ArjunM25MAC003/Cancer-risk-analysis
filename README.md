@@ -4,7 +4,7 @@ Predicts patient cancer risk tier (Low / Medium / High) from demographic,
 environmental exposure, and symptom-severity data, and serves it through a
 Streamlit form.
 
-## Repo contents
+## Repository contents
 - `cancer_risk_notebook.ipynb` — EDA, preprocessing, SMOTE, model comparison
   (Logistic Regression → Decision Tree → Random Forest → Gradient Boosting →
   XGBoost), Optuna tuning, and model serialization.
